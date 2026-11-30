@@ -10,7 +10,9 @@ The goal was to create a virtualized server environment that would later serve a
 
 Prepared the Windows Server environment and reviewed the initial Server Manager configuration.
 
-![Initial Server Manager Setup](01-Environment-and-Installation/01-server-manager-initial-setup.png)
+![Initial Server Manager Setup](../01-Environment-and-Installation/01-server-manager-initial-setup.png)
+
+*Figure 1. Initial Windows Server Manager configuration.*
 
 *Figure 1. Initial Windows Server Manager configuration.*
 
