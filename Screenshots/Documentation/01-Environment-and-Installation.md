@@ -14,13 +14,11 @@ Prepared the Windows Server environment and reviewed the initial Server Manager 
 
 *Figure 1. Initial Windows Server Manager configuration.*
 
-*Figure 1. Initial Windows Server Manager configuration.*
-
 ## Step 2 — Windows Server Setup
 
 Configured the Windows Server installation environment.
 
-![Windows Server Setup](01-Environment-and-Installation/02-windows-server-setup.png)
+![Windows Server Setup](../01-Environment-and-Installation/02-windows-server-setup.png)
 
 *Figure 2. Windows Server installation setup.*
 
