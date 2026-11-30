@@ -26,7 +26,7 @@ Configured the Windows Server installation environment.
 
 Installed Windows Server 2022 to serve as the domain controller for the lab.
 
-![Windows Server Installation](01-Environment-and-Installation/03-windows-server-installation.png)
+![Windows Server Installation](../01-Environment-and-Installation/03-windows-server-installation.png)
 
 *Figure 3. Windows Server 2022 installation.*
 
@@ -34,7 +34,7 @@ Installed Windows Server 2022 to serve as the domain controller for the lab.
 
 Created and configured the virtual machine in Oracle VirtualBox.
 
-![Virtual Machine Configuration](01-Environment-and-Installation/04-virtual-machine-configuration.png)
+![Virtual Machine Configuration](../01-Environment-and-Installation/04-virtual-machine-configuration.png)
 
 *Figure 4. Virtual machine configuration in VirtualBox.*
 
@@ -42,7 +42,7 @@ Created and configured the virtual machine in Oracle VirtualBox.
 
 Reviewed the virtual machine hardware and system settings.
 
-![Virtual Machine Settings](01-Environment-and-Installation/05-virtual-machine-settings.png)
+![Virtual Machine Settings](../01-Environment-and-Installation/05-virtual-machine-settings.png)
 
 *Figure 5. Virtual machine hardware settings.*
 
@@ -50,7 +50,7 @@ Reviewed the virtual machine hardware and system settings.
 
 Configured the network settings required for the isolated Active Directory lab environment.
 
-![Windows Server Network Settings](01-Environment-and-Installation/06-windows-server-network-settings.png)
+![Windows Server Network Settings](../01-Environment-and-Installation/06-windows-server-network-settings.png)
 
 *Figure 6. Windows Server network configuration.*
 
@@ -58,7 +58,7 @@ Configured the network settings required for the isolated Active Directory lab e
 
 Completed the initial server configuration before installing Active Directory Domain Services.
 
-![Server Configuration](01-Environment-and-Installation/07-server-configuration.png)
+![Server Configuration](../01-Environment-and-Installation/07-server-configuration.png)
 
 *Figure 7. Initial server configuration.*
 
@@ -66,7 +66,7 @@ Completed the initial server configuration before installing Active Directory Do
 
 Documented the Windows Server installation source used for the lab.
 
-![Windows Server Download Reference](01-Environment-and-Installation/08-windows-server-download-reference.png)
+![Windows Server Download Reference](../01-Environment-and-Installation/08-windows-server-download-reference.png)
 
 *Figure 8. Windows Server installation reference.*
 
@@ -74,7 +74,7 @@ Documented the Windows Server installation source used for the lab.
 
 Documented the Windows Server installation media used to create the virtual machine.
 
-![Windows Server Download](01-Environment-and-Installation/09-windows-server-download.png)
+![Windows Server Download](../01-Environment-and-Installation/09-windows-server-download.png)
 
 *Figure 9. Windows Server installation media.*
 
